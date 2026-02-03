@@ -1,0 +1,15 @@
+C:\C#1\Examen\bin\Debug\net10.0\Examen.exe
+C:\C#1\Examen\bin\Debug\net10.0\Examen.deps.json
+C:\C#1\Examen\bin\Debug\net10.0\Examen.runtimeconfig.json
+C:\C#1\Examen\bin\Debug\net10.0\Examen.dll
+C:\C#1\Examen\bin\Debug\net10.0\Examen.pdb
+C:\C#1\Examen\obj\Debug\net10.0\Examen.GeneratedMSBuildEditorConfig.editorconfig
+C:\C#1\Examen\obj\Debug\net10.0\Examen.AssemblyInfoInputs.cache
+C:\C#1\Examen\obj\Debug\net10.0\Examen.AssemblyInfo.cs
+C:\C#1\Examen\obj\Debug\net10.0\Examen.csproj.CoreCompileInputs.cache
+C:\C#1\Examen\obj\Debug\net10.0\Examen.dll
+C:\C#1\Examen\obj\Debug\net10.0\refint\Examen.dll
+C:\C#1\Examen\obj\Debug\net10.0\Examen.pdb
+C:\C#1\Examen\obj\Debug\net10.0\Examen.genruntimeconfig.cache
+C:\C#1\Examen\obj\Debug\net10.0\ref\Examen.dll
+C:\C#1\Examen\obj\Debug\net10.0\Examen.sourcelink.json
